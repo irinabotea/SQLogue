@@ -24,7 +24,7 @@ All three use the same data, schema context and deterministic execution controls
 
 Open the Git root in VS Code with GitHub Copilot. For specification work on Windows, use Git, Python 3.11+, uv and PowerShell 7+ (`pwsh`). Install the [Specify CLI](https://github.github.io/spec-kit/installation.html) with `uv tool install specify-cli==1.5.1` and check `specify version`. The repository includes the Copilot integration; do not repeat initialization on each clone.
 
-Use a feature branch and Conventional Commits. Review the constitution before starting. In Copilot Chat, specify the outcome, clarify requirements, plan, generate tasks, analyze consistency, implement and verify convergence. Review each step before proceeding.
+Use a feature branch and Conventional Commits. Review the [constitution](.specify/memory/constitution.md) before starting. In Copilot Chat, specify the outcome, clarify requirements, plan, generate tasks, analyze consistency, implement and verify convergence. Review each step before proceeding.
 
 ## Roadmap
 
