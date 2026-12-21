@@ -1,0 +1,37 @@
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+.azure/
+local.settings.json
+*.publishsettings
+
+# Development environments and build products
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage/
+node_modules/
+dist/
+build/
+*.log
+Thumbs.db
+.DS_Store
+
+# Local datasets, database backups and unredacted runs
+*.bak
+*.bacpac
+*.mdf
+*.ldf
+*.db
+/data/
+/database/downloads/
+/experiments/raw/
+/experiments/traces/
