@@ -28,7 +28,7 @@ Use a feature branch and Conventional Commits. Review the [constitution](.specif
 
 ## Roadmap
 
-1. Establish a repeatable BusinessDB dataset and design SQLogueDB.
+1. Establish a repeatable [BusinessDB dataset](specs/001-businessdb-foundation/spec.md) and design SQLogueDB.
 2. Build the FastAPI schema catalog, authorization and read-only SQL service with automated tests and CI.
 3. Connect Microsoft Foundry and implement measurement before comparing A, B and C.
 4. Build the React conversation and BI experience, then integrate Entra ID before shared access.
